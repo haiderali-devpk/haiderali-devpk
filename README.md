@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="https://haider-ali-portfolio-xi.vercel.app"><strong>View My Portfolio</strong></a>
+  🌐 <a href="https://haider-ali-portfolio-9y1z.vercel.app/"><strong>View My Portfolio</strong></a>
 </p>
 
 ---
@@ -31,7 +31,7 @@
 | **TaskFlow Hub** — Modern task management web app | [taskflow-hub-ivory.vercel.app](https://taskflow-hub-ivory.vercel.app) |
 | **Tax Consultant Expert** — Professional tax consulting website for Adv. Babar | [tax-consultant-expert.vercel.app](https://tax-consultant-expert.vercel.app) |
 | **Age Finder Calculator** — Calculate exact age from date of birth | [age-finder-calculator.vercel.app](https://age-finder-calculator.vercel.app) |
-| **Calculator** — Simple, responsive calculator | [calculator-psi-two-34.vercel.app](https://calculator-psi-two-34.vercel.app) |
+| **Calculator** — Simple, responsive calculator | [basic-calculator-opal-rho.vercel.app](https://basic-calculator-opal-rho.vercel.app) |
 
 ---
 
