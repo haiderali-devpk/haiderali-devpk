@@ -31,7 +31,7 @@
 | **TaskFlow Hub** — Modern task management web app | [taskflow-hub-ivory.vercel.app](https://taskflow-hub-ivory.vercel.app) |
 | **Tax Consultant Expert** — Professional tax consulting website for Adv. Babar | [tax-consultant-expert.vercel.app](https://tax-consultant-expert.vercel.app) |
 | **Age Finder Calculator** — Calculate exact age from date of birth | [age-finder-calculator.vercel.app](https://age-finder-calculator.vercel.app) |
-| **Calculator** — Simple, responsive calculator | [basic-calculator-opal-rho.vercel.app](https://basic-calculator-opal-rho.vercel.app) |
+| **Calculator** — Simple, responsive calculator | [basic-calculator-opal-rho.vercel.app](https://basic-calculator-opal-rho.vercel.app/) |
 
 ---
 
